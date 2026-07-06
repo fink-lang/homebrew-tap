@@ -1,7 +1,7 @@
 class Fink < Formula
   desc "ƒink — a functional programming language and compiler toolchain"
   homepage "https://github.com/fink-lang/fink"
-  version "0.96.0"
+  version "0.98.0"
   license "MIT"
 
   livecheck do
@@ -11,23 +11,23 @@ class Fink < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/fink-lang/fink/releases/download/v0.96.0/fink-0.96.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c8bda43f78c77e51331f2f960cedd076dd87c28af152e7cf915c7cfddb9687d6"
+      url "https://github.com/fink-lang/fink/releases/download/v0.98.0/fink-0.98.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e99f1eccb4811ca6699cdf7d1133bdbf15dd67c2ecaadc379fc917c93e84f0a1"
     end
     on_intel do
-      url "https://github.com/fink-lang/fink/releases/download/v0.96.0/fink-0.96.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1a103fdfb025cd702d784ac4306e20a4e1f02043687194a88d98583d90dc8b68"
+      url "https://github.com/fink-lang/fink/releases/download/v0.98.0/fink-0.98.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3cd40ba73f02f1e3e3121cd72d4b666e89ea6f518662fbdf4babd2853dd599ed"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fink-lang/fink/releases/download/v0.96.0/fink-0.96.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fe15ccdcff9c5b9b8633bec6a8cc48de5b876bd08c7951e0e7538c575f135121"
+      url "https://github.com/fink-lang/fink/releases/download/v0.98.0/fink-0.98.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bfacffda0cae35a8257317f575ad448eb58d30ef2e4a80ba15798a9e50d19f59"
     end
     on_intel do
-      url "https://github.com/fink-lang/fink/releases/download/v0.96.0/fink-0.96.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "09b6749591eead9ff9474e8f11a41c254b9010b510b4c9cca79980c78bb4ea89"
+      url "https://github.com/fink-lang/fink/releases/download/v0.98.0/fink-0.98.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d9405cea626a36e53f2acae1c4423753d8ab1187fc461b25378593a76575cef9"
     end
   end
 
